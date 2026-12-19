@@ -55,7 +55,8 @@ lines.push('');
 lines.push('Items with thin metadata (' + thinMetadata.length + '):');
 lines = lines.concat(thinMetadata.map(function (s) { return '  ' + s; }));
 
-var BACKUP_DIR = '/Users/jaredeberle/git/zotero-helpers/backups';
+var home = Services.dirsvc.get('Home', Components.interfaces.nsIFile).path;
+var BACKUP_DIR = PathUtils.join(home, 'git', 'zotero-helpers', 'backups');
 await IOUtils.makeDirectory(BACKUP_DIR, { ignoreExisting: true });
 var ts = new Date().toISOString().replace(/[:.]/g, '-');
 var outPath = PathUtils.join(BACKUP_DIR, 'health-report-' + ts + '.txt');

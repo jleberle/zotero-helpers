@@ -38,7 +38,8 @@ lines.push('Already tagged "Annotated": ' + alreadyTagged);
 lines.push('Newly tagged: ' + newlyTagged.length);
 lines = lines.concat(newlyTagged.map(function (s) { return '  ' + s; }));
 
-var BACKUP_DIR = '/Users/jaredeberle/git/zotero-helpers/backups';
+var home = Services.dirsvc.get('Home', Components.interfaces.nsIFile).path;
+var BACKUP_DIR = PathUtils.join(home, 'git', 'zotero-helpers', 'backups');
 await IOUtils.makeDirectory(BACKUP_DIR, { ignoreExisting: true });
 var outPath = PathUtils.join(BACKUP_DIR, 'tag-annotated-result.txt');
 await IOUtils.writeUTF8(outPath, lines.join('\n'));
