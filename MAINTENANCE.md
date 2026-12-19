@@ -1,4 +1,4 @@
-# zotero-helpers — session notes
+# Maintenance
 
 README.md documents the library workflow (inbox processing, the controlled tag
 vocabulary, projects, saved searches). This file is the operational part.

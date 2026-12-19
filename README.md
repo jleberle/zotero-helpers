@@ -58,3 +58,5 @@ Don't tag `Annotated` by hand — [tag-annotated.js](tag-annotated.js) detects i
 ## Reference
 
 Full rationale, the original 208→44 tag consolidation table, and flagged edge cases are in [change_report.md](change_report.md).
+
+See the [maintenance notes](MAINTENANCE.md) for script safety, tag conventions, and integrations.
